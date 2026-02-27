@@ -1,0 +1,349 @@
+/* MenShoes.css */
+
+/* Base Styles */
+.menMenShoesPage {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  max-width: 100%;
+  overflow-x: hidden;
+  background-color: #f9f9f9;
+}
+
+.menContainer {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* Page Title */
+.menPageTitle {
+  text-align: center;
+  font-size: 2.5rem;
+  margin: 30px 0;
+  color: #222;
+  position: relative;
+  padding-bottom: 15px;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.menPageTitle::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #ff6b6b, #4ecdc4);
+}
+
+/* Banner Styles */
+.menMainBanner {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+  transition: transform 0.3s ease;
+  animation: scaleIn 0.8s ease-out;
+}
+
+.menMainBanner:hover {
+  transform: translateY(-5px);
+}
+
+.menBannerImage {
+  width: 100%;
+  height: 700px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.menMainBanner:hover .menBannerImage {
+  transform: scale(1.03);
+}
+
+.menBannerContent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: flex-start;
+  padding: 0 30px 20px 30px;
+  background: linear-gradient(90deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.3) 100%);
+  color: white;
+}
+
+/* Banner Titles */
+.menLargeBannerTitle {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.2;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  animation: slideInLeft 0.8s ease-out;
+}
+
+.menMediumBannerTitle {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.menSmallBannerTitle {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Shop Now Button */
+.menShopNowButton {
+  padding: 12px 30px;
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  animation: fadeIn 1s ease-out 0.3s both;
+}
+
+.menShopNowButton:hover {
+  background-color: white;
+  color: #333;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.3);
+}
+
+/* Section Heading */
+.menSectionHeading {
+  text-align: center;
+  font-size: 2rem;
+  margin: 50px 0 30px;
+  color: #444;
+  position: relative;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.menSectionHeading::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, #ff6b6b, #4ecdc4);
+}
+
+/* Grid Layout */
+.menTopSectionGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto;
+  gap: 20px;
+  margin-bottom: 50px;
+}
+
+.menSmallerBanner {
+  grid-column: span 1;
+  grid-row: span 2;
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.menSmallBanner {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.menSmallerBanner:hover, .menSmallBanner:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.menSmallerBanner .menBannerImage, 
+.menSmallBanner .menBannerImage {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.menSmallerBanner:hover .menBannerImage,
+.menSmallBanner:hover .menBannerImage {
+  transform: scale(1.05);
+}
+
+.menSmallerBanner .menBannerContent,
+.menSmallBanner .menBannerContent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: start;
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .menLargeBannerTitle {
+    font-size: 3rem;
+  }
+  
+  .menTopSectionGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .menSmallerBanner {
+    grid-column: span 1;
+    grid-row: span 1;
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .menPageTitle {
+    font-size: 2rem;
+  }
+  
+  .menLargeBannerTitle {
+    font-size: 2.2rem;
+  }
+  
+  .menBannerImage {
+    height: 400px;
+  }
+  
+  .menBannerContent {
+    padding: 0 30px;
+  }
+  
+  .menSectionHeading {
+    font-size: 1.8rem;
+  }
+  
+  .menMediumBannerTitle {
+    font-size: 2rem;
+  }
+  
+  .menSmallBannerTitle {
+    font-size: 1.5rem;
+  }
+  
+  .menShopNowButton {
+    padding: 10px 25px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .menPageTitle {
+    font-size: 1.8rem;
+  }
+  
+  .menLargeBannerTitle {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+  }
+  
+  .menBannerImage {
+    height: 300px;
+  }
+  
+  .menTopSectionGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .menSmallerBanner, .menSmallBanner {
+    height: 250px;
+  }
+  
+  .menSectionHeading {
+    font-size: 1.6rem;
+    margin: 40px 0 20px;
+  }
+  
+  .menShopNowButton {
+    padding: 8px 20px;
+    font-size: 0.8rem;
+  }
+}

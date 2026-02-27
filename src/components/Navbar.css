@@ -1,0 +1,394 @@
+.navbar {
+  background-color: white;
+  color: #333;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #eee;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
+.logo-svg {
+  background-color: transparent;
+  height: 60%;
+  width: 90px; /* Adjust as needed */
+  margin-right: 20px;
+  padding-left: 10px;
+  
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.tagline {
+  font-size: 0.8em;
+  margin-left: 5px;
+  color: #777;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  margin-left: 20px;
+  position: relative; /* For dropdown positioning */
+}
+
+.nav-links li:first-child {
+  margin-left: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  padding: 10px 0;
+  display: block;
+}
+
+.nav-links a.active {
+  font-weight: bold;
+}
+
+.nav-links a .arrow {
+  margin-left: 5px;
+  font-size: 0.8em;
+}
+/* Dropdown List Items */
+.dropdown {
+  position: relative; /* For positioning the dropdown menu */
+}
+
+/* Top-Level Links */
+.dropdown > a {
+  display: block;
+  padding: 12px 20px; /* Adjust spacing to match the image */
+  text-decoration: none;
+  color: #000; /* Black text as in the image */
+  font-family: Arial, sans-serif; /* Adjust font to match the image */
+  font-size: 16px; /* Adjust font size */
+  position: relative; /* For the down arrow */
+}
+
+/* Active Link */
+.dropdown > a.active {
+  font-weight: bold; /* Optional: Make the active link bold */
+}
+
+/* Down Arrow */
+.dropdown > a::after {
+  content: "⮛"; /* Down arrow */
+  font-size: 12px; /* Small arrow size */
+  position: absolute;
+  right: 8px; /* Position the arrow */
+  top: 50%;
+  transform: translateY(-50%); /* Vertically center the arrow */
+  color: #000; /* Black arrow */
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  display: none;
+  border-radius: 8px; /* Soft, modern border-radius */
+  position: absolute;
+  top: 100%; /* Position below the parent link */
+  left: 0;
+  background: linear-gradient(135deg, #ffffff 0%, #f9f9fb 100%); /* Subtle gradient background */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15); /* Deeper, elegant shadow */
+  list-style: none;
+  padding: 8px 0; /* Consistent vertical padding */
+  margin: 0;
+  width: 150px; /* Fixed width for uniformity */
+  z-index: 11; /* Ensure dropdown appears above other content */
+  opacity: 0; /* For fade-in effect */
+  transform: translateY(8px); /* Subtle slide-up effect */
+  transition: opacity 0.3s ease, transform 0.3s ease; /* Smoother transitions */
+}
+
+/* Show Dropdown on Hover */
+.dropdown:hover .dropdown-menu {
+  display: block;
+  opacity: 1; /* Fade-in */
+  transform: translateY(0); /* Slide to original position */
+}
+
+/* Dropdown Menu Items */
+.dropdown-menu li {
+  display: block;
+  margin: 0; /* Remove any default margins */
+}
+
+.dropdown-menu li a {
+  display: flex; /* Flex for consistent alignment */
+  align-items: center; /* Vertically center content */
+  padding: 12px 16px; /* Balanced padding for touch-friendly interaction */
+  text-decoration: none;
+  color: #1c2526; /* Sophisticated dark text */
+  font-size: 15px; /* Clear, readable font size */
+  font-weight: 500; /* Medium weight for modern typography */
+  line-height: 1.5; /* Improved readability */
+  background-color: transparent; /* Ensure no default background */
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease; /* Smooth hover effects */
+  cursor: pointer; /* Pointer cursor for better UX */
+  width: 100%; /* Ensure all items are equal width */
+  box-sizing: border-box; /* Prevent padding issues */
+}
+
+/* Hover Effect for Dropdown Menu Items */
+.dropdown-menu li a:hover {
+  background-color: #f7dce2; /* Soft blue-gray hover background */
+  color: #ff2e63; /* Vibrant blue for hover text */
+  transform: translateX(4px); /* Subtle slide-right effect on hover */
+  border-radius: 4px; /* Rounded hover effect */
+}
+
+/* Active/Focus State for Accessibility */
+.dropdown-menu li a:active,
+.dropdown-menu li a:focus {
+  background-color: #d1e3fa; /* Slightly darker blue for active state */
+  color: #003d99; /* Darker blue for focus */
+  outline: none; /* Remove default outline */
+}
+
+/* Subtle Divider Between Items */
+.dropdown-menu li:not(:last-child) {
+  border-bottom: 1px solid #e9ecef; /* Light divider for separation */
+}
+
+/* Optional: Add a slight scale effect for the dropdown menu on hover */
+.dropdown:hover .dropdown-menu {
+  transform: translateY(0) scale(1.02); /* Slight scale-up for emphasis */
+}
+.nav-icons {
+  display: flex;
+  align-items: center;
+}
+
+.nav-icons .icon {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #333;
+  display: flex;
+  align-items: center;
+  position: relative; /* For cart count positioning */
+}
+
+.nav-icons .icon img,
+.nav-icons .icon svg {
+  width: 25px; /* Adjust icon size */
+  height: 25px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  background-color: #ff2e63;
+  color: white;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+/* Search Bar Styles */
+.search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  padding: 8px 40px 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em;
+  outline: none;
+  width: 0;
+  opacity: 0;
+  transition: width 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+
+.search-container.open .search-input {
+  width: 250px; /* Adjust as needed */
+  opacity: 1;
+}
+
+.search-icon {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+}
+
+.close-icon {
+  position: absolute;
+  right: 35px; /* Adjust position relative to search icon */
+  cursor: pointer;
+}
+
+/* Hamburger Menu Styles (for smaller screens) */
+.hamburger {
+  display: none; /* Hidden by default on larger screens */
+  cursor: pointer;
+  padding: 10px;
+}
+
+.hamburger span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: #333;
+  margin: 5px 0;
+  transition: 0.4s;
+  align-items: center;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: translateY(8px) rotate(-45deg);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: translateY(-8px) rotate(45deg);
+}
+
+/* Navbar.css */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    height: 70px; /* Increased height */
+    align-items: center; /* Ensure items are vertically centered */
+    padding: 0 15px; /* Space out logo and icons/hamburger */
+  }
+
+  .navbar-brand {
+    order: 1; /* Move logo to the middle visually */
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hamburger {
+    display: block;
+    order: 0; /* Move hamburger to the left */
+  }
+
+  .nav-icons {
+    order: 3; /* Move icons to the right */
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #f8f8f8;
+    position: absolute;
+    top: 70px; /* Adjust based on navbar height */
+    left: 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    z-index: 10;
+    align-items: center; /* Center the list items horizontally */
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+    margin-left: 0; /* Remove default left margin */
+    color: #333;
+    text-align: center; /* Center the text within the list item */
+    width: 100%; /* Make each list item take full width */
+  }
+
+  .nav-links li a {
+    display: block; /* Make the link a block element to take full width */
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    text-align: center; /* Center the link text */
+  }
+
+  .nav-links li:last-child a {
+    border-bottom: none;
+  }
+
+  .dropdown-menu {
+    position: static;
+    border: none;
+    box-shadow: none;
+    display: none; /* Initially hidden in mobile view */
+    padding-left: 0; /* Reset left padding for centered dropdown items */
+    width: 100%; /* Make dropdown take full width */
+  }
+
+  .dropdown.active > .dropdown-menu { /* Show dropdown when parent li has 'active' class (you might need JS to toggle this on mobile) */
+    display: block;
+  }
+
+  .dropdown.active > .dropdown-menu li a {
+    padding-left: 20px; /* Add some indentation for dropdown items */
+    text-align: left; /* Align dropdown text to the left for better readability */
+  }
+
+  .search-container {
+    margin-left: 0; /* Reset auto margin */
+    margin-top: 10px;
+  }
+
+  .search-container.open {
+    position: static;
+    width: 100%;
+  }
+
+  .search-container.open .search-input {
+    width: 100%;
+
+  }
+
+  .close-icon {
+    right: 1px;
+  }
+}
+
+/* Further adjustments for smaller mobile screens */
+@media (max-width: 480px) {
+  .navbar-brand .logo {
+    font-size: 1.2em;
+  }
+
+  .navbar-brand .tagline {
+    display: none; /* Optionally hide tagline on very small screens */
+  }
+
+  .nav-icons .icon {
+    margin-left: 10px;
+  }
+
+  .cart-count {
+    width: 16px;
+    height: 16px;
+    font-size: 10px;
+  }
+}
